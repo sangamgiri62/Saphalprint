@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Saphal Print Solutions</title>
+    <meta name="description" content="Contact Saphal Print Solutions and Photo Studio." />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar" style="background-color: white; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+      <div class="container nav-container">
+        <a href="index.html" class="logo">
+          <img src="images/saphalprintlogo.jfif" alt="Saphal Print Solutions Logo" style="height: 50px; border-radius: 8px;" />
+        </a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a href="#" class="btn btn-primary nav-inquiry-btn" style="margin-right: 15px; padding: 8px 20px; font-size: 0.95rem; border-radius: 8px; color: white !important;">Inquiry</a>
+        <div class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </header>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-light" style="padding-top: 120px;">
+      <div class="container">
+        <div class="text-center">
+          <h2>Contact Us</h2>
+          <div class="divider mx-auto"></div>
+          <p>
+            Get in touch with Saphal Print Solutions and Photo Studio today.
+          </p>
+        </div>
+        <div class="booking-container animate-on-scroll" style="margin-top: 40px;">
+          <div class="booking-text">
+            <h3 style="margin-bottom: 20px; font-size: 2rem;">Get In Touch</h3>
+            <p style="color: var(--text-light); margin-bottom: 30px; font-size: 1.1rem; line-height: 1.8;">
+              We're always ready to help you with your printing and photography needs. Reach out to us through any of the following channels.
+            </p>
+            
+            <div class="contact-info-list" style="display: flex; flex-direction: column; gap: 20px;">
+              <div class="contact-card" style="padding: 20px; display: flex; align-items: center; gap: 20px; text-align: left; margin: 0;">
+                <i class="fas fa-phone-alt fa-flip-horizontal" style="font-size: 2.2rem; color: var(--primary-color); margin: 0;"></i>
+                <div>
+                  <h4 style="margin-bottom: 5px; font-size: 1.2rem;">Phone / WhatsApp</h4>
+                  <p style="margin-bottom: 0; font-weight: 500;"><a href="tel:9805142753">9805142753</a></p>
+                </div>
+              </div>
+              <div class="contact-card" style="padding: 20px; display: flex; align-items: center; gap: 20px; text-align: left; margin: 0;">
+                <i class="fas fa-envelope" style="font-size: 2.2rem; color: var(--primary-color); margin: 0;"></i>
+                <div>
+                  <h4 style="margin-bottom: 5px; font-size: 1.2rem;">Email Address</h4>
+                  <p style="margin-bottom: 0; font-weight: 500;"><a href="mailto:safalkandel349@gmail.com">safalkandel349@gmail.com</a></p>
+                </div>
+              </div>
+              <div class="contact-card" style="padding: 20px; display: flex; align-items: center; gap: 20px; text-align: left; margin: 0;">
+                <i class="fas fa-map-marker-alt" style="font-size: 2.2rem; color: var(--primary-color); margin: 0;"></i>
+                <div>
+                  <h4 style="margin-bottom: 5px; font-size: 1.2rem;">Our Studio</h4>
+                  <p style="margin-bottom: 0; font-weight: 500;">Mangala-2, Babiyachaur, Myagdi</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-form" style="flex: 1.2;">
+            <h3 class="text-center" style="margin-bottom: 20px; font-size: 1.8rem;">
+              Send us a message via WhatsApp
+            </h3>
+            <form id="whatsapp-form">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Your Phone</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" required />
+              </div>
+              <div class="form-group">
+                <label for="service">Select Service</label>
+                <select id="service" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option value="Photocopy">Photocopy</option>
+                  <option value="Photo Printing">Photo Printing</option>
+                  <option value="Color Print">Color Print</option>
+                  <option value="Bides ko Document">Bides ko Document haru</option>
+                  <option value="Certificate Design">Certificate Design & Print</option>
+                  <option value="Photo Framing">Photo Framing</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" />
+              </div>
+              <div class="form-group">
+                <label for="message">Additional Details</label>
+                <textarea id="message" rows="4" placeholder="How can we help you?"></textarea>
+              </div>
+              <button type="submit" class="btn btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Send to WhatsApp
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section" style="background-color: white; padding-bottom: 0;">
+      <div class="container animate-on-scroll">
+        <div class="text-center">
+          <h2>Find Us Here</h2>
+          <div class="divider mx-auto" style="margin-bottom: 20px;"></div>
+        </div>
+      </div>
+      <div class="map-container animate-on-scroll" style="margin-top: 30px; line-height: 0;">
+        <iframe 
+          src="https://maps.google.com/maps?q=Mangala-2,Babiyachaur,Myagdi&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+          width="100%" 
+          height="450" 
+          frameborder="0" 
+          style="border:0;" 
+          allowfullscreen="" 
+          aria-hidden="false" 
+          tabindex="0">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-container">
+          <div class="footer-col">
+            <h3>Saphal Print Solutions</h3>
+            <p>Premium print, document, and photography services. Capturing your moments and handling your documents with care. Founded by Saphal Kandel.</p>
+            <div class="footer-social">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Info</h4>
+            <p><i class="fas fa-envelope"></i> safalkandel349@gmail.com</p>
+            <p><i class="fas fa-phone-alt fa-flip-horizontal"></i> 9805142753</p>
+            <p><i class="fas fa-map-marker-alt"></i> Mangala-2, Babiyachaur, Myagdi</p>
+          </div>
+        </div>
+        <div class="footer-bottom" style="text-align: center;">
+          <p>Copyright &copy; 2026 Saphal Print Solutions and Photo Studio. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
